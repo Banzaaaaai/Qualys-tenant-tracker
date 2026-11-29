@@ -1,7 +1,7 @@
 # Qualys Tenant Version Report
 
 - **Tenant identifier:** qualysapi.qg2.apps.qualys.eu
-- **Last checked:** 2026-11-28T15:50:12Z
+- **Last checked:** 2026-11-29T15:52:23Z
 - **Total modules:** 37
 
 | Module | API Field | Current Version | First Seen | Last Changed |
