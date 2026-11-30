@@ -1166,5 +1166,13 @@
     "new_version": "1.15.0-145",
     "old_version": "1.15.0-130",
     "timestamp": "2026-11-27T16:59:05Z"
+  },
+  {
+    "api_field": "SM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "SM",
+    "new_version": "2.9.3.0-72",
+    "old_version": "2.9.3.0-68",
+    "timestamp": "2026-11-30T19:44:54Z"
   }
 ]
