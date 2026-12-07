@@ -13,7 +13,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
         "version": "2.14"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "CA": {
       "release": {
@@ -48,7 +48,7 @@
         "url": "https://docs.qualys.com/en/ca/release-notes/ca_application/release_2_9.htm",
         "version": "2.9"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "CERTVIEW": {
       "release": {
@@ -67,7 +67,7 @@
         "url": "https://docs.qualys.com/en/certview/release-notes/certview/release_4_8_2.htm",
         "version": "4.8.2"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "CLOUDVIEW": {
       "release": {
@@ -126,7 +126,7 @@
         "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_29.htm",
         "version": "2.29"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "CONN": {
       "release": {
@@ -145,7 +145,7 @@
         "url": "https://docs.qualys.com/en/conn/release-notes/connector/release_2_22.htm",
         "version": "2.22"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "CS": {
       "release": {
@@ -204,7 +204,7 @@
         "url": "https://docs.qualys.com/en/cs/release-notes/container_security/release_1_46.htm",
         "version": "1.46"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "ETM": {
       "release": {
@@ -263,7 +263,7 @@
         "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_15.htm",
         "version": "1.15"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "FIM": {
       "release": {
@@ -294,7 +294,7 @@
         "url": "https://docs.qualys.com/en/fim/release-notes/file_integrity_monitoring/release_4_9_5.htm",
         "version": "4.9.5"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "ISL": {
       "release": {
@@ -337,7 +337,7 @@
         "url": "https://docs.qualys.com/en/pm/release-notes/patch_management/release_4_3.htm",
         "version": "4.3"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "ITAM": {
       "release": {
@@ -396,7 +396,7 @@
         "url": "https://docs.qualys.com/en/csam/release-notes/cybersecurity_asset_management/release_3_8.htm",
         "version": "3.8"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "OCA": {
       "release": {
@@ -411,7 +411,7 @@
         "url": "https://docs.qualys.com/en/oca/release-notes/oca/release_1_14.htm",
         "version": "1.14"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "PM": {
       "release": {
@@ -430,7 +430,7 @@
         "url": " https://docs.qualys.com/en/pm/release-notes/patch_management/release_3_6.htm",
         "version": "3.6"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "PS": {
       "release": {
@@ -445,34 +445,26 @@
         "url": "https://docs.qualys.com/en/ps/release-notes/ps/release_2_8.htm",
         "version": "2.8"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "QFLOW": {
       "release": {
         "features": [
           {
-            "description": "You can now create QFlow workflows just by describing them.Generate with AIoption is now available on the\u00a0Create Workflow screen along withFrom scratchandUse a template, so instead of building a workflow node by node, you can tell QFlow what you want and generate a workflow. This is available now for AWS and Azure workflows.",
-            "title": "Generate Workflows with AI"
+            "description": "Qualys Flow 1.26 expands Oracle Cloud Infrastructure (OCI) region support for your workflows.",
+            "title": "Release 1.26"
           },
           {
-            "description": "When saving a QFlow workflow, you can now choose how it gets deployed across your cloud environment:",
-            "title": "Deploy workflows based on tags"
-          },
-          {
-            "description": "When configuring a Resource, Action, or Raw node against an AWS or Azure service, QFlow now shows in-context descriptions for:",
-            "title": "API and parameter descriptions for AWS and Azure"
-          },
-          {
-            "description": "We have added 13 new QFlow templates across AWS and Azure, bringing the total in the\u00a0template library from407 to 420. These templates enable one-click remediation of cloud vulnerabilities and misconfigurations, reducing manual effort and improving compliance posture. Each template maps to a Control ID within TotalCloud for precise governance.",
-            "title": "Added support for New\u00a0AWS and Azure templates"
+            "description": "QFlow 1.25 adds a permissions check for Amazon Web Services (AWS) connectors in the workflow Editor.",
+            "title": "Release 1.25"
           }
         ],
         "release_date": null,
-        "title": "Qualys\u00a0Flow Release 1.24",
-        "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_24.htm",
-        "version": "1.24"
+        "title": "Qualys Flow Release 1.26 and 1.25",
+        "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_26.htm",
+        "version": "1.26"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "QGS": {
       "release": {
@@ -487,7 +479,7 @@
         "url": "https://docs.qualys.com/en/qgs/release-notes/qgs/release_3_16_2.htm",
         "version": "3.16.2"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "QWEB_PC": {
       "release": {
@@ -510,7 +502,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_pa/pa/release_1_18.htm",
         "version": "1.18"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "QWEB_VM": {
       "release": {
@@ -525,7 +517,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
         "version": "2.14"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "SEM": {
       "release": {
@@ -548,7 +540,7 @@
         "url": "https://docs.qualys.com/en/vmdr-mobile/release-notes/vmdr_mobile/release_1_6_1.htm",
         "version": "1.6.1"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "SM": {
       "release": {
@@ -583,7 +575,7 @@
         "url": "https://docs.qualys.com/en/car/release-notes/car/release_2_9_3.htm",
         "version": "2.9.3"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "TA": {
       "release": {
@@ -634,7 +626,7 @@
         "url": "https://docs.qualys.com/en/ta/release-notes/total_ai/release_2_0.htm",
         "version": "2.0"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "TC": {
       "release": {
@@ -693,7 +685,7 @@
         "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_29.htm",
         "version": "2.29"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "UD": {
       "release": {
@@ -708,7 +700,7 @@
         "url": "https://docs.qualys.com/en/ud/release-notes/unified_dashboard/release_2_18.htm",
         "version": "2.18"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     },
     "WAS": {
       "release": {
@@ -735,7 +727,7 @@
         "url": "https://docs.qualys.com/en/tas/release-notes/total_app_sec/release_2_1.htm",
         "version": "2.1"
       },
-      "retrieved_at": "2026-12-06T15:58:05Z"
+      "retrieved_at": "2026-12-07T20:14:10Z"
     }
   },
   "parse_format_version": 3,
@@ -1796,6 +1788,68 @@
       "source": "qualys_release_notes_index",
       "version": "1.15.0-145"
     },
+    "ETM|1.15.0-154": {
+      "module": "ETM",
+      "release": {
+        "features": [
+          {
+            "description": "Availability:Enablement Required (Beta)",
+            "title": "(Beta) Explore All Attack Path Rules in the New Catalog Tab"
+          },
+          {
+            "description": "Availability:Enablement Required (Beta)",
+            "title": "(Beta) Attack Paths for Identity Domain"
+          },
+          {
+            "description": "Availability:Enablement Required (Beta)",
+            "title": "(Beta) 20 New Attack Path Rules"
+          },
+          {
+            "description": "Availability:Generally Available",
+            "title": "Prioritize Validated Findings That Are Reachable from the Internet"
+          },
+          {
+            "description": "Availability:Generally Available",
+            "title": "Download TruConfirm Scan Results as a CSV Report"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "See Why TruConfirm Reached Each Result on Cloud Agent Assets"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Create Alerts Using TruConfirm Tokens"
+          },
+          {
+            "description": "Availability:Generally Available",
+            "title": "Scope TruConfirm Assessments by Past Results, Scan Date, and QVSS"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "TruConfirm Scans Are Now Automatically Deleted After 30 Days"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Launch TruConfirm Scans from Risk Management"
+          },
+          {
+            "description": "Availability:Enablement Required (Beta)",
+            "title": "(Beta) Export Attack Path Data Using APIs"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Find CVEs InstaScan Can Validate in TruLens"
+          }
+        ],
+        "release_date": null,
+        "title": "ETM Release 1.15",
+        "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_15.htm",
+        "version": "1.15.0-154"
+      },
+      "retrieved_at": "2026-12-07T20:14:10Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.15.0-154"
+    },
     "FIM|4.9.4.0-38": {
       "module": "FIM",
       "release": {
@@ -2523,6 +2577,36 @@
       "retrieved_at": "2026-11-11T14:43:33Z",
       "source": "qualys_release_notes_index",
       "version": "2.7.0.0-22"
+    },
+    "QFLOW|1.24.0": {
+      "module": "QFLOW",
+      "release": {
+        "features": [
+          {
+            "description": "You can now create QFlow workflows just by describing them.Generate with AIoption is now available on the\u00a0Create Workflow screen along withFrom scratchandUse a template, so instead of building a workflow node by node, you can tell QFlow what you want and generate a workflow. This is available now for AWS and Azure workflows.",
+            "title": "Generate Workflows with AI"
+          },
+          {
+            "description": "When saving a QFlow workflow, you can now choose how it gets deployed across your cloud environment:",
+            "title": "Deploy workflows based on tags"
+          },
+          {
+            "description": "When configuring a Resource, Action, or Raw node against an AWS or Azure service, QFlow now shows in-context descriptions for:",
+            "title": "API and parameter descriptions for AWS and Azure"
+          },
+          {
+            "description": "We have added 13 new QFlow templates across AWS and Azure, bringing the total in the\u00a0template library from407 to 420. These templates enable one-click remediation of cloud vulnerabilities and misconfigurations, reducing manual effort and improving compliance posture. Each template maps to a Control ID within TotalCloud for precise governance.",
+            "title": "Added support for New\u00a0AWS and Azure templates"
+          }
+        ],
+        "release_date": null,
+        "title": "Qualys\u00a0Flow Release 1.24",
+        "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_24.htm",
+        "version": "1.24.0"
+      },
+      "retrieved_at": "2026-12-07T20:14:10Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.24.0"
     },
     "QWEB_PC|1.16.0": {
       "module": "QWEB_PC",
