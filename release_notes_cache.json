@@ -13,7 +13,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
         "version": "2.14"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "CA": {
       "release": {
@@ -48,7 +48,7 @@
         "url": "https://docs.qualys.com/en/ca/release-notes/ca_application/release_2_9.htm",
         "version": "2.9"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "CERTVIEW": {
       "release": {
@@ -67,7 +67,7 @@
         "url": "https://docs.qualys.com/en/certview/release-notes/certview/release_4_8_2.htm",
         "version": "4.8.2"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "CLOUDVIEW": {
       "release": {
@@ -126,7 +126,7 @@
         "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_29.htm",
         "version": "2.29"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "CONN": {
       "release": {
@@ -145,7 +145,7 @@
         "url": "https://docs.qualys.com/en/conn/release-notes/connector/release_2_22.htm",
         "version": "2.22"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "CS": {
       "release": {
@@ -153,6 +153,10 @@
           {
             "description": "",
             "title": "Introduced Container Runtime Policy: UI and API Support"
+          },
+          {
+            "description": "",
+            "title": "Introduced Vulnerability Exploit Detections using\u00a0CRS"
           },
           {
             "description": "",
@@ -193,10 +197,6 @@
           {
             "description": "",
             "title": "Introduced Tagging and Retention Support for Code Assets"
-          },
-          {
-            "description": "",
-            "title": "KSPM Enhancements: CIS OKE Benchmark v2.0 and Posture Report Improvements"
           }
         ],
         "release_date": null,
@@ -204,7 +204,7 @@
         "url": "https://docs.qualys.com/en/cs/release-notes/container_security/release_1_46.htm",
         "version": "1.46"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "ETM": {
       "release": {
@@ -263,7 +263,7 @@
         "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_15.htm",
         "version": "1.15"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "FIM": {
       "release": {
@@ -294,7 +294,7 @@
         "url": "https://docs.qualys.com/en/fim/release-notes/file_integrity_monitoring/release_4_9_5.htm",
         "version": "4.9.5"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "ISL": {
       "release": {
@@ -337,7 +337,7 @@
         "url": "https://docs.qualys.com/en/pm/release-notes/patch_management/release_4_3.htm",
         "version": "4.3"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "ITAM": {
       "release": {
@@ -396,7 +396,7 @@
         "url": "https://docs.qualys.com/en/csam/release-notes/cybersecurity_asset_management/release_3_8.htm",
         "version": "3.8"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "OCA": {
       "release": {
@@ -411,7 +411,7 @@
         "url": "https://docs.qualys.com/en/oca/release-notes/oca/release_1_14.htm",
         "version": "1.14"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "PM": {
       "release": {
@@ -430,7 +430,7 @@
         "url": " https://docs.qualys.com/en/pm/release-notes/patch_management/release_3_6.htm",
         "version": "3.6"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "PS": {
       "release": {
@@ -445,7 +445,7 @@
         "url": "https://docs.qualys.com/en/ps/release-notes/ps/release_2_8.htm",
         "version": "2.8"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "QFLOW": {
       "release": {
@@ -464,7 +464,7 @@
         "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_26.htm",
         "version": "1.26"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "QGS": {
       "release": {
@@ -479,7 +479,7 @@
         "url": "https://docs.qualys.com/en/qgs/release-notes/qgs/release_3_16_2.htm",
         "version": "3.16.2"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "QWEB_PC": {
       "release": {
@@ -502,7 +502,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_pa/pa/release_1_18.htm",
         "version": "1.18"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "QWEB_VM": {
       "release": {
@@ -517,30 +517,22 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
         "version": "2.14"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "SEM": {
       "release": {
         "features": [
           {
-            "description": "We have now implemented Qualys Query Language (QQL) token standardization across all Qualys applications. As part of this enhancement, both common and VMDR Mobile-specific tokens are updated with new token names that follow a standard, consistent nomenclature.The new token format follows the syntax:entity.attributeFor example, in the new token,policy.createdDate, policyis the entity,\u2026",
-            "title": "Implementation of QQL Token Standardization"
-          },
-          {
-            "description": "The following new Finding tokens are added to\u00a0theVulnerabilitytab:",
-            "title": "New Tokens"
-          },
-          {
-            "description": "With this release, we have extended our support for OpenID\u00a0Connect Authentication Client Management\u00a0capabilities from UI.\u00a0This update enables secure authentication and authorization for API access directly from the user interface.\u00a0Our API interactions are now authenticated with enhanced security measures.",
-            "title": "Support for Auth ID Client Management from UI"
+            "description": "",
+            "title": "Read Risk, Status, and Metrics Faster with the New VMDR Mobile UI 5.0"
           }
         ],
         "release_date": null,
-        "title": "VMDR Mobile Release 1.6.1",
-        "url": "https://docs.qualys.com/en/vmdr-mobile/release-notes/vmdr_mobile/release_1_6_1.htm",
-        "version": "1.6.1"
+        "title": "VMDR Mobile 1.7",
+        "url": "https://docs.qualys.com/en/vmdr-mobile/release-notes/vmdr_mobile/release_1_7.htm",
+        "version": "1.7"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "SM": {
       "release": {
@@ -575,7 +567,7 @@
         "url": "https://docs.qualys.com/en/car/release-notes/car/release_2_9_3.htm",
         "version": "2.9.3"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "TA": {
       "release": {
@@ -626,7 +618,7 @@
         "url": "https://docs.qualys.com/en/ta/release-notes/total_ai/release_2_0.htm",
         "version": "2.0"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "TC": {
       "release": {
@@ -685,7 +677,7 @@
         "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_29.htm",
         "version": "2.29"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "UD": {
       "release": {
@@ -700,7 +692,7 @@
         "url": "https://docs.qualys.com/en/ud/release-notes/unified_dashboard/release_2_18.htm",
         "version": "2.18"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     },
     "WAS": {
       "release": {
@@ -727,7 +719,7 @@
         "url": "https://docs.qualys.com/en/tas/release-notes/total_app_sec/release_2_1.htm",
         "version": "2.1"
       },
-      "retrieved_at": "2026-12-07T20:14:10Z"
+      "retrieved_at": "2026-12-09T21:44:22Z"
     }
   },
   "parse_format_version": 3,
@@ -1918,6 +1910,40 @@
       "source": "qualys_release_notes_index",
       "version": "4.9.5.0-17"
     },
+    "FIM|4.9.5.0-23": {
+      "module": "FIM",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Run Correlation Rules Every Hour to Detect Incidents Sooner"
+          },
+          {
+            "description": "",
+            "title": "Troubleshoot Stopped FIM Agents Sooner with Daily Failure Reasons"
+          },
+          {
+            "description": "",
+            "title": "Verify the Reporting Period in Scheduled Event Reports"
+          },
+          {
+            "description": "For more information, refer to theSearch Events Tokens.",
+            "title": "New Tokens in FIM"
+          },
+          {
+            "description": "",
+            "title": "Fixes"
+          }
+        ],
+        "release_date": null,
+        "title": "File Integrity Monitoring Release 4.9.5",
+        "url": "https://docs.qualys.com/en/fim/release-notes/file_integrity_monitoring/release_4_9_5.htm",
+        "version": "4.9.5.0-23"
+      },
+      "retrieved_at": "2026-12-09T21:44:22Z",
+      "source": "qualys_release_notes_index",
+      "version": "4.9.5.0-23"
+    },
     "ISL|4.1.0.0-282": {
       "module": "ISL",
       "release": {
@@ -2578,6 +2604,24 @@
       "source": "qualys_release_notes_index",
       "version": "2.7.0.0-22"
     },
+    "PS|2.8.0.0-14": {
+      "module": "PS",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Track Sensor and Configuration Changes in Activity Logs"
+          }
+        ],
+        "release_date": null,
+        "title": "Network Passive Sensor Release 2.8",
+        "url": "https://docs.qualys.com/en/ps/release-notes/ps/release_2_8.htm",
+        "version": "2.8.0.0-14"
+      },
+      "retrieved_at": "2026-12-09T21:44:22Z",
+      "source": "qualys_release_notes_index",
+      "version": "2.8.0.0-14"
+    },
     "QFLOW|1.24.0": {
       "module": "QFLOW",
       "release": {
@@ -2813,6 +2857,24 @@
       "retrieved_at": "2026-11-23T18:45:53Z",
       "source": "qualys_release_notes_index",
       "version": "2.14.0-5-58"
+    },
+    "QWEB_VM|2.14.0-7-60": {
+      "module": "QWEB_VM",
+      "release": {
+        "features": [
+          {
+            "description": "The following reported and notable customer issue is\u00a0fixed in this release:",
+            "title": "Fix"
+          }
+        ],
+        "release_date": null,
+        "title": "VMDR Release 2.14",
+        "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
+        "version": "2.14.0-7-60"
+      },
+      "retrieved_at": "2026-12-09T21:44:22Z",
+      "source": "qualys_release_notes_index",
+      "version": "2.14.0-7-60"
     },
     "SM|2.9.2.0-37": {
       "module": "SM",
