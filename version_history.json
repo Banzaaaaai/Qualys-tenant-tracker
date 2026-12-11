@@ -1270,5 +1270,13 @@
     "new_version": "2.19.0-19",
     "old_version": "2.18.0-9-43",
     "timestamp": "2026-12-10T23:34:13Z"
+  },
+  {
+    "api_field": "QFLOW-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "QFLOW",
+    "new_version": "1.26.0",
+    "old_version": "1.24.0",
+    "timestamp": "2026-12-11T07:48:12Z"
   }
 ]

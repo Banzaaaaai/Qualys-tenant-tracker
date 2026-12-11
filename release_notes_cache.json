@@ -2676,6 +2676,28 @@
       "source": "qualys_release_notes_index",
       "version": "1.24.0"
     },
+    "QFLOW|1.26.0": {
+      "module": "QFLOW",
+      "release": {
+        "features": [
+          {
+            "description": "Qualys Flow 1.26 expands Oracle Cloud Infrastructure (OCI) region support for your workflows.",
+            "title": "Release 1.26"
+          },
+          {
+            "description": "QFlow 1.25 adds a permissions check for Amazon Web Services (AWS) connectors in the workflow Editor.",
+            "title": "Release 1.25"
+          }
+        ],
+        "release_date": null,
+        "title": "Qualys Flow Release 1.26 and 1.25",
+        "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_26.htm",
+        "version": "1.26.0"
+      },
+      "retrieved_at": "2026-12-11T07:48:12Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.26.0"
+    },
     "QWEB_PC|1.16.0": {
       "module": "QWEB_PC",
       "release": {
