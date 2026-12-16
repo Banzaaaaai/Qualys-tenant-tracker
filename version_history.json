@@ -1302,5 +1302,13 @@
     "new_version": "4.3.0.0-339",
     "old_version": "4.3.0.0-320",
     "timestamp": "2026-12-15T07:50:05Z"
+  },
+  {
+    "api_field": "WAS-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "WAS",
+    "new_version": "1.33.0.0-7",
+    "old_version": "1.32.0.0-17",
+    "timestamp": "2026-12-16T07:48:50Z"
   }
 ]

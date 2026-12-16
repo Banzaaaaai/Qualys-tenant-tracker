@@ -3405,6 +3405,48 @@
       "retrieved_at": "2026-11-25T17:38:08Z",
       "source": "qualys_release_notes_index",
       "version": "1.32.0.0-17"
+    },
+    "WAS|1.33.0.0-7": {
+      "module": "WAS",
+      "release": {
+        "features": [
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Diagnose Vulnerability Scans with Scan Analyzer"
+          },
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Authenticate Scans with Postman Collections"
+          },
+          {
+            "description": "Applies to:TotalAppSec and Web Application Scanning",
+            "title": "Schedule Reports for Dashboards with Web Application Scanning Widgets"
+          },
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Skip Notification Emails for Scheduled Reports with No Findings"
+          },
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Trace Discovered APIs to Their Assets"
+          },
+          {
+            "description": "Applies to:TotalAppSec and Web Application Scanning",
+            "title": "Troubleshoot Discovery Scans with Debug Scan"
+          },
+          {
+            "description": "The following important and notable customer issues are fixed in this release:",
+            "title": "Fixes"
+          }
+        ],
+        "release_date": null,
+        "title": "TotalAppSec Release 2.13 | Web Application Scanning Release 1.33",
+        "url": "https://docs.qualys.com/en/tas/release-notes/total_app_sec/tas_2_13_was_1_33.htm",
+        "version": "1.33.0.0-7"
+      },
+      "retrieved_at": "2026-12-16T07:48:50Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.33.0.0-7"
     }
   }
 }

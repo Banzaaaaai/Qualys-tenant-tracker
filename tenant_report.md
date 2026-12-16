@@ -1,7 +1,7 @@
 # Qualys Tenant Version Report
 
 - **Tenant identifier:** qualysapi.qg2.apps.qualys.eu
-- **Last checked:** 2026-12-15T15:48:45Z
+- **Last checked:** 2026-12-16T07:48:50Z
 - **Total modules:** 37
 
 | Module | API Field | Current Version | First Seen | Last Changed |
@@ -42,4 +42,4 @@
 | UD | UD-VERSION | 2.19.0-19 | 2026-09-10T15:39:50Z | 2026-12-10T23:34:13Z |
 | WAF | WAF-VERSION | 2.13.8.4 | 2026-09-10T15:39:50Z | 2026-09-10T15:39:50Z |
 | WAF_V3 | WAF_V3-VERSION | 3.0.4.0 | 2026-09-10T15:39:50Z | 2026-09-10T15:39:50Z |
-| WAS | WAS-VERSION | 1.32.0.0-17 | 2026-09-10T15:39:50Z | 2026-11-25T17:38:08Z |
+| WAS | WAS-VERSION | 1.33.0.0-7 | 2026-09-10T15:39:50Z | 2026-12-16T07:48:50Z |
