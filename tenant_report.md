@@ -1,7 +1,7 @@
 # Qualys Tenant Version Report
 
 - **Tenant identifier:** qualysapi.qg2.apps.qualys.eu
-- **Last checked:** 2026-12-16T07:48:50Z
+- **Last checked:** 2026-12-16T15:47:53Z
 - **Total modules:** 37
 
 | Module | API Field | Current Version | First Seen | Last Changed |
@@ -15,7 +15,7 @@
 | CS | CS-VERSION | 1.45.5-16 | 2026-09-10T15:39:50Z | 2026-10-07T13:57:10Z |
 | ETM | ETM-VERSION | 1.15.0-154 | 2026-09-10T15:39:50Z | 2026-12-07T20:14:10Z |
 | FIM | FIM-VERSION | 4.9.5.0-23 | 2026-09-10T15:39:50Z | 2026-12-09T21:44:22Z |
-| ICS | ICS-VERSION | 1.7.1.0-10 | 2026-09-10T15:39:50Z | 2026-11-02T16:33:41Z |
+| ICS | ICS-VERSION | 1.7.2.0-11 | 2026-09-10T15:39:50Z | 2026-12-16T15:47:53Z |
 | IOC | IOC-VERSION | 3.8.5 | 2026-09-10T15:39:50Z | 2026-09-30T13:00:57Z |
 | ISL | ISL-VERSION | 4.3.0.0-339 | 2026-09-10T15:39:50Z | 2026-12-15T07:50:05Z |
 | ISPM | ISPM-VERSION | 1.6.0-33 | 2026-09-10T15:39:50Z | 2026-11-17T16:29:30Z |
