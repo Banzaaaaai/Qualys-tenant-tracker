@@ -1318,5 +1318,13 @@
     "new_version": "1.7.2.0-11",
     "old_version": "1.7.1.0-10",
     "timestamp": "2026-12-16T15:47:53Z"
+  },
+  {
+    "api_field": "CS-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "CS",
+    "new_version": "1.46.5-10",
+    "old_version": "1.45.5-16",
+    "timestamp": "2026-12-17T07:48:30Z"
   }
 ]

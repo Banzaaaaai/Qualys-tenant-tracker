@@ -1280,6 +1280,68 @@
       "source": "qualys_release_notes_index",
       "version": "1.45.5-16"
     },
+    "CS|1.46.5-10": {
+      "module": "CS",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Introduced Container Runtime Policy: UI and API Support"
+          },
+          {
+            "description": "",
+            "title": "Introduced Vulnerability Exploit Detections using\u00a0CRS"
+          },
+          {
+            "description": "",
+            "title": "Introduced Count and TruRisk\u2122 Trending Widgets for Assets"
+          },
+          {
+            "description": "",
+            "title": "Enhanced Vulnerabilities Page: Dashboard, Trending Views, Attack Path Insights, and New Filters"
+          },
+          {
+            "description": "",
+            "title": "Enhanced Hosts Page: All Container Runtimes Now Displayed"
+          },
+          {
+            "description": "",
+            "title": "Enhanced Dynamic Exceptions: New Fields and Expanded Container QQL Filters"
+          },
+          {
+            "description": "",
+            "title": "Introduced Image and Container Compliance Reports: CID-Level Pass/Fail Breakdown"
+          },
+          {
+            "description": "",
+            "title": "Enhanced Vulnerability Reports: Deleted Registries, Exception Names, and Image Identifiers"
+          },
+          {
+            "description": "",
+            "title": "Enhanced Image Secret Report: OS Column Now Available"
+          },
+          {
+            "description": "",
+            "title": "Introduced Policy, Policy Evaluation, and Events for Code Assets"
+          },
+          {
+            "description": "",
+            "title": "Enhanced SCA Vulnerability Filtering on Code and Vulnerabilities Pages"
+          },
+          {
+            "description": "",
+            "title": "Introduced Tagging and Retention Support for Code Assets"
+          }
+        ],
+        "release_date": null,
+        "title": "Container Security Release 1.46",
+        "url": "https://docs.qualys.com/en/cs/release-notes/container_security/release_1_46.htm",
+        "version": "1.46.5-10"
+      },
+      "retrieved_at": "2026-12-17T07:48:30Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.46.5-10"
+    },
     "ETM|1.13.0-280": {
       "module": "ETM",
       "release": {
