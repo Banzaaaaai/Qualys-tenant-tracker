@@ -1358,5 +1358,37 @@
     "new_version": "4.3.0.0-343",
     "old_version": "4.3.0.0-339",
     "timestamp": "2026-12-18T07:48:54Z"
+  },
+  {
+    "api_field": "MTG-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "MTG",
+    "new_version": "4.3.0.0-344",
+    "old_version": "4.3.0.0-343",
+    "timestamp": "2026-12-18T15:47:59Z"
+  },
+  {
+    "api_field": "ISL-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "ISL",
+    "new_version": "4.3.0.0-344",
+    "old_version": "4.3.0.0-343",
+    "timestamp": "2026-12-18T15:47:59Z"
+  },
+  {
+    "api_field": "PM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "PM",
+    "new_version": "4.3.0.0-344",
+    "old_version": "4.3.0.0-343",
+    "timestamp": "2026-12-18T15:47:59Z"
+  },
+  {
+    "api_field": "ISPM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "ISPM",
+    "new_version": "1.7.0-30",
+    "old_version": "1.6.0-33",
+    "timestamp": "2026-12-18T15:47:59Z"
   }
 ]

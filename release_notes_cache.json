@@ -2442,6 +2442,52 @@
       "source": "qualys_release_notes_index",
       "version": "4.3.0.0-343"
     },
+    "ISL|4.3.0.0-344": {
+      "module": "ISL",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Create Ring-Based Deployment Jobs from the Jobs Page"
+          },
+          {
+            "description": "",
+            "title": "Overview and Operational Status Page Enhancements"
+          },
+          {
+            "description": "",
+            "title": "Expand Patch Coverage to macOS 27 GoldenGate"
+          },
+          {
+            "description": "",
+            "title": "Keep Automated Jobs Aligned with Patch Tuesday"
+          },
+          {
+            "description": "",
+            "title": "Preview and Download Exactly Which Assets a Job Will Patch Before You Deploy"
+          },
+          {
+            "description": "",
+            "title": "Share Job Results by Email with a Report Download Link"
+          },
+          {
+            "description": "",
+            "title": "Get Accurate Missing Patches for Linux Assets with Extended Support Subscriptions"
+          },
+          {
+            "description": "Refer to the following table to learn more about the new token in this release.",
+            "title": "New QQL Tokens"
+          }
+        ],
+        "release_date": null,
+        "title": "TruRisk\u2122 Eliminate Release 4.3",
+        "url": "https://docs.qualys.com/en/pm/release-notes/patch_management/release_4_3.htm",
+        "version": "4.3.0.0-344"
+      },
+      "retrieved_at": "2026-12-18T15:47:59Z",
+      "source": "qualys_release_notes_index",
+      "version": "4.3.0.0-344"
+    },
     "ITAM|3.7.3.0-23": {
       "module": "ITAM",
       "release": {
