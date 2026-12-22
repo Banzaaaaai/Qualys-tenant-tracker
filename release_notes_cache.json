@@ -4,7 +4,7 @@
       "release": {
         "features": [
           {
-            "description": "The following reported and notable customer issue is\u00a0fixed in this release:",
+            "description": "The following reported and notable customer issue is\u00c2\u00a0fixed in this release:",
             "title": "Fix"
           }
         ],
@@ -13,7 +13,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
         "version": "2.14"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "CA": {
       "release": {
@@ -48,7 +48,7 @@
         "url": "https://docs.qualys.com/en/ca/release-notes/ca_application/release_2_9.htm",
         "version": "2.9"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "CERTVIEW": {
       "release": {
@@ -58,7 +58,7 @@
             "title": "Spot Certificate Risk Faster with a Cleaner, More Readable Interface"
           },
           {
-            "description": "To make queries consistent across theAsset DetailsandCertificate Detailspages, certificate instance QQL tokens now share the asset.certificate.instance prefix.\u00a0For example, certificate.instance.port (Asset Details) and asset.instance.port (Certificate Details) are both now asset.certificate.instance.port.",
+            "description": "To make queries consistent across theAsset DetailsandCertificate Detailspages, certificate instance QQL tokens now share the asset.certificate.instance prefix.\u00c2\u00a0For example, certificate.instance.port (Asset Details) and asset.instance.port (Certificate Details) are both now asset.certificate.instance.port.",
             "title": "Updated QQL Tokens"
           }
         ],
@@ -67,13 +67,13 @@
         "url": "https://docs.qualys.com/en/certview/release-notes/certview/release_4_8_2.htm",
         "version": "4.8.2"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "CLOUDVIEW": {
       "release": {
         "features": [
           {
-            "description": "",
+            "description": "Applicable for:\u00c2\u00c2",
             "title": "Create One CSPM Report That Covers All Your Clouds"
           },
           {
@@ -105,6 +105,10 @@
             "title": "See the Full JSON Metadata for AWS and Azure Resources"
           },
           {
+            "description": "",
+            "title": "Add Cloud Organization Details to Alert Notifications"
+          },
+          {
             "description": "The following section describes the new tokens introduced as part of TotalCloud 2.30.",
             "title": "New Tokens"
           },
@@ -122,7 +126,7 @@
         "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_30.htm",
         "version": "2.30"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "CONN": {
       "release": {
@@ -130,6 +134,10 @@
           {
             "description": "",
             "title": "Support for New AWS Regions"
+          },
+          {
+            "description": "",
+            "title": "Validate Your Delta Sync Event Deployment from the Connector"
           }
         ],
         "release_date": null,
@@ -137,7 +145,7 @@
         "url": "https://docs.qualys.com/en/conn/release-notes/connector/release_2_23.htm",
         "version": "2.23"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "CS": {
       "release": {
@@ -148,11 +156,11 @@
           },
           {
             "description": "",
-            "title": "Introduced Vulnerability Exploit Detections using\u00a0CRS"
+            "title": "Introduced Vulnerability Exploit Detections using\u00c2\u00a0CRS"
           },
           {
             "description": "",
-            "title": "Introduced Count and TruRisk\u2122 Trending Widgets for Assets"
+            "title": "Introduced Count and TruRisk\u00e2\u0084\u00a2 Trending Widgets for Assets"
           },
           {
             "description": "",
@@ -160,7 +168,7 @@
           },
           {
             "description": "",
-            "title": "Enhanced Hosts Page: All Container Runtimes Now Displayed"
+            "title": "Enhanced Hosts Page: All Container Runtimes Now Displayed\u00c2"
           },
           {
             "description": "",
@@ -188,7 +196,7 @@
           },
           {
             "description": "",
-            "title": "Introduced Tagging and Retention Support for Code Assets"
+            "title": "Introduced Tagging and Retention Support for Code Assets\u00c2"
           }
         ],
         "release_date": null,
@@ -196,7 +204,7 @@
         "url": "https://docs.qualys.com/en/cs/release-notes/container_security/release_1_46.htm",
         "version": "1.46"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "ETM": {
       "release": {
@@ -255,7 +263,7 @@
         "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_15.htm",
         "version": "1.15"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "FIM": {
       "release": {
@@ -286,7 +294,7 @@
         "url": "https://docs.qualys.com/en/fim/release-notes/file_integrity_monitoring/release_4_9_5.htm",
         "version": "4.9.5"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "ISL": {
       "release": {
@@ -325,11 +333,11 @@
           }
         ],
         "release_date": null,
-        "title": "TruRisk\u2122 Eliminate Release 4.3",
+        "title": "TruRisk\u00e2\u0084\u00a2 Eliminate Release 4.3",
         "url": "https://docs.qualys.com/en/pm/release-notes/patch_management/release_4_3.htm",
         "version": "4.3"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "ITAM": {
       "release": {
@@ -344,7 +352,7 @@
           },
           {
             "description": "",
-            "title": "Discover\u00a0MCP Servers on Your Internet-Facing Assets"
+            "title": "Discover\u00c2\u00a0MCP Servers on Your Internet-Facing Assets"
           },
           {
             "description": "",
@@ -388,47 +396,47 @@
         "url": "https://docs.qualys.com/en/csam/release-notes/cybersecurity_asset_management/release_3_8.htm",
         "version": "3.8"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "OCA": {
       "release": {
         "features": [
           {
-            "description": "",
-            "title": "Enhanced User Interface"
+            "description": "\u00c2",
+            "title": "Improved\u00c2\u00a0User Interface"
           }
         ],
         "release_date": null,
-        "title": "Out-of-band Configuration Assessment Release 1.14",
-        "url": "https://docs.qualys.com/en/oca/release-notes/oca/release_1_14.htm",
-        "version": "1.14"
+        "title": "Out-of-band Configuration Assessment Release 1.15",
+        "url": "https://docs.qualys.com/en/oca/release-notes/oca/release_1_15.htm",
+        "version": "1.15"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "PM": {
       "release": {
         "features": [
           {
-            "description": "You can now initiate the Eliminations workflow from theVMDR Prioritizationtab. This workflow allows you to select multiple assets using tags and apply a fix when a patch is not available for those assets. Unlike the workflow through theVulnerabilitiestab, which includes only 200 assets, one asset for each\u00a0QID, this new workflow groups the related assets for each QID, including more than 200\u2026",
+            "description": "You can now initiate the Eliminations workflow from theVMDR Prioritizationtab. This workflow allows you to select multiple assets using tags and apply a fix when a patch is not available for those assets. Unlike the workflow through theVulnerabilitiestab, which includes only 200 assets, one asset for each\u00c2\u00a0QID, this new workflow groups the related assets for each QID, including more than 200\u2026",
             "title": "Eliminations Workflow from VMDR Prioritization tab"
           },
           {
-            "description": "We now support patching for non-security updates for the Linux assets. For more information on the supported operating systems, seeNSU Supported Linux Operating Systems.",
+            "description": "We now support patching for non-security updates for the Linux assets. For more information on the supported operating systems, see\u00c2NSU Supported Linux Operating Systems.",
             "title": "Support Patching for Non-Security Updates for Linux Platform"
           }
         ],
         "release_date": null,
-        "title": "Patch Management Release 3.6",
+        "title": "Patch Management Release 3.6\u00c2",
         "url": " https://docs.qualys.com/en/pm/release-notes/patch_management/release_3_6.htm",
         "version": "3.6"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "PS": {
       "release": {
         "features": [
           {
-            "description": "",
+            "description": "\u00c2",
             "title": "Track Sensor and Configuration Changes in Activity Logs"
           }
         ],
@@ -437,7 +445,7 @@
         "url": "https://docs.qualys.com/en/ps/release-notes/ps/release_2_8.htm",
         "version": "2.8"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "QFLOW": {
       "release": {
@@ -456,7 +464,7 @@
         "url": "https://docs.qualys.com/en/qflow/release-notes/qflow/release_1_26.htm",
         "version": "1.26"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "QGS": {
       "release": {
@@ -471,7 +479,7 @@
         "url": "https://docs.qualys.com/en/qgs/release-notes/qgs/release_3_16_2.htm",
         "version": "3.16.2"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "QWEB_PC": {
       "release": {
@@ -518,13 +526,13 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_pa/pa/release_1_19.htm",
         "version": "1.19"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "QWEB_VM": {
       "release": {
         "features": [
           {
-            "description": "The following reported and notable customer issue is\u00a0fixed in this release:",
+            "description": "The following reported and notable customer issue is\u00c2\u00a0fixed in this release:",
             "title": "Fix"
           }
         ],
@@ -533,7 +541,7 @@
         "url": "https://docs.qualys.com/en/vm/release-notes/mergedProjects/qualys_vmdr_rn/vmdr/release_2_14.htm",
         "version": "2.14"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "SEM": {
       "release": {
@@ -548,7 +556,7 @@
         "url": "https://docs.qualys.com/en/vmdr-mobile/release-notes/vmdr_mobile/release_1_7.htm",
         "version": "1.7"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "SM": {
       "release": {
@@ -562,7 +570,7 @@
             "title": "Schedule Software Packages for Automated Deployments"
           },
           {
-            "description": "You can now enable an independent, second-level approval workflow before approving a script or software package. Users cannot approve their own scripts or packages, even if they have approval permission. Another user with approval permission must review and approve them before they can be scheduled or executed.",
+            "description": "You can now enable an independent, second-level approval workflow before approving a script or software package. Users cannot approve their own scripts or packages, even if they have approval permission. Another user with approval permission must review and approve them before they can be scheduled or executed.\u00c2",
             "title": "Require Second Reviewer Before Scripts and Packages Run"
           },
           {
@@ -583,7 +591,7 @@
         "url": "https://docs.qualys.com/en/car/release-notes/car/release_2_9_3.htm",
         "version": "2.9.3"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "TA": {
       "release": {
@@ -642,13 +650,13 @@
         "url": "https://docs.qualys.com/en/ta/release-notes/total_ai/release_2_1.htm",
         "version": "2.1"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "TC": {
       "release": {
         "features": [
           {
-            "description": "",
+            "description": "Applicable for:\u00c2\u00c2",
             "title": "Create One CSPM Report That Covers All Your Clouds"
           },
           {
@@ -680,6 +688,10 @@
             "title": "See the Full JSON Metadata for AWS and Azure Resources"
           },
           {
+            "description": "",
+            "title": "Add Cloud Organization Details to Alert Notifications"
+          },
+          {
             "description": "The following section describes the new tokens introduced as part of TotalCloud 2.30.",
             "title": "New Tokens"
           },
@@ -697,7 +709,7 @@
         "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_30.htm",
         "version": "2.30"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "UD": {
       "release": {
@@ -716,26 +728,26 @@
         "url": "https://docs.qualys.com/en/ud/release-notes/unified_dashboard/release_2_19.htm",
         "version": "2.19"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     },
     "WAS": {
       "release": {
         "features": [
           {
-            "description": "With the MuleSoft API Connectors, TotalAppSec can discover Swagger files with all endpoints exposed in your environment. This enhances the TotalAppSec's discovery feature and strengthens your organization's security posture.",
-            "title": "Discover APIs using\u00a0MuleSoft\u00a0API Connectors"
+            "description": "With the MuleSoft API Connectors, TotalAppSec can discover Swagger files with all endpoints exposed in your environment. This enhances the TotalAppSec's discovery feature and strengthens your organization's security posture.\u00c2",
+            "title": "Discover APIs using\u00c2\u00a0MuleSoft\u00c2\u00a0API Connectors\u00c2"
           },
           {
-            "description": "With the Azure API Connectors, TotalAppSec can now discover Swagger files with all endpoints exposed in your Azure environment. This enhances the TotalAppSec's discovery feature and strengthens your organization's security posture.",
-            "title": "Discover APIs using Azure API Connectors"
+            "description": "With the Azure API Connectors, TotalAppSec can now discover Swagger files with all endpoints exposed in your Azure environment. This enhances the TotalAppSec's discovery feature and strengthens your organization's security posture.\u00c2",
+            "title": "Discover APIs using Azure API Connectors\u00c2\u00a0\u00c2"
           },
           {
-            "description": "You can create new widgets to display discovered application data, which includes discovered web applications and discovered APIs.",
+            "description": "You can create new widgets to display discovered application data, which includes discovered web applications and discovered APIs.\u00c2",
             "title": "Support for Discovery Widgets in Dashboard"
           },
           {
-            "description": "You can now view and download the report for the API collection.",
-            "title": "View and Download API Reports"
+            "description": "You can now view and download the report for the API collection.\u00c2",
+            "title": "View and Download API Reports\u00c2"
           }
         ],
         "release_date": null,
@@ -743,7 +755,7 @@
         "url": "https://docs.qualys.com/en/tas/release-notes/total_app_sec/release_2_1.htm",
         "version": "2.1"
       },
-      "retrieved_at": "2026-12-20T15:50:01Z"
+      "retrieved_at": "2026-12-22T07:48:55Z"
     }
   },
   "parse_format_version": 3,
@@ -1122,6 +1134,68 @@
       "source": "qualys_release_notes_index",
       "version": "2.29.1-34"
     },
+    "CLOUDVIEW|2.30.0-167": {
+      "module": "CLOUDVIEW",
+      "release": {
+        "features": [
+          {
+            "description": "Applicable for:\u00c2\u00c2",
+            "title": "Create One CSPM Report That Covers All Your Clouds"
+          },
+          {
+            "description": "",
+            "title": "Rich Filters for Inventory and Posture"
+          },
+          {
+            "description": "",
+            "title": "Discover Amazon Bedrock AgentCore Runtimes and Guardrails"
+          },
+          {
+            "description": "",
+            "title": "Group and Filter OCI Posture Results by Compartment"
+          },
+          {
+            "description": "",
+            "title": "Assess the Posture of Your GCP Assured Workloads Projects"
+          },
+          {
+            "description": "",
+            "title": "Find Sensitive Data Stored in Your GCP Cloud Storage Buckets"
+          },
+          {
+            "description": "",
+            "title": "Find Resources by Qualys Tag Including Dynamic Tags"
+          },
+          {
+            "description": "",
+            "title": "See the Full JSON Metadata for AWS and Azure Resources"
+          },
+          {
+            "description": "",
+            "title": "Add Cloud Organization Details to Alert Notifications"
+          },
+          {
+            "description": "The following section describes the new tokens introduced as part of TotalCloud 2.30.",
+            "title": "New Tokens"
+          },
+          {
+            "description": "SeeControl Permissions for AWSto understand the permissions needed for the new controls.",
+            "title": "Control Updates"
+          },
+          {
+            "description": "We fixed the following important and notable issues in this release.",
+            "title": "Fixes"
+          }
+        ],
+        "release_date": null,
+        "title": "TotalCloud Release 2.30",
+        "url": "https://docs.qualys.com/en/tc/release-notes/totalcloud/release_2_30.htm",
+        "version": "2.30.0-167"
+      },
+      "retrieved_at": "2026-12-22T07:48:55Z",
+      "source": "qualys_release_notes_index",
+      "version": "2.30.0-167"
+    },
     "CONN|2.20.1-8": {
       "module": "CONN",
       "release": {
@@ -1217,6 +1291,28 @@
       "retrieved_at": "2026-11-26T17:19:56Z",
       "source": "qualys_release_notes_index",
       "version": "2.22.0-40"
+    },
+    "CONN|2.23.0-39": {
+      "module": "CONN",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Support for New AWS Regions"
+          },
+          {
+            "description": "",
+            "title": "Validate Your Delta Sync Event Deployment from the Connector"
+          }
+        ],
+        "release_date": null,
+        "title": "Connector Release 2.23",
+        "url": "https://docs.qualys.com/en/conn/release-notes/connector/release_2_23.htm",
+        "version": "2.23.0-39"
+      },
+      "retrieved_at": "2026-12-22T07:48:55Z",
+      "source": "qualys_release_notes_index",
+      "version": "2.23.0-39"
     },
     "CS|1.45.5-16": {
       "module": "CS",
