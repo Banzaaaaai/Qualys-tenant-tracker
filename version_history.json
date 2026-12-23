@@ -1406,5 +1406,13 @@
     "new_version": "2.23.0-39",
     "old_version": "2.22.0-40",
     "timestamp": "2026-12-22T07:48:55Z"
+  },
+  {
+    "api_field": "ETM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "ETM",
+    "new_version": "1.15.0-160",
+    "old_version": "1.15.0-154",
+    "timestamp": "2026-12-23T15:48:09Z"
   }
 ]
