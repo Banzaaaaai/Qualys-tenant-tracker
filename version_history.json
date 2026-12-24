@@ -1414,5 +1414,21 @@
     "new_version": "1.15.0-160",
     "old_version": "1.15.0-154",
     "timestamp": "2026-12-23T15:48:09Z"
+  },
+  {
+    "api_field": "ITAM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "ITAM",
+    "new_version": "3.8.0.0-67",
+    "old_version": "3.8.0.0-63",
+    "timestamp": "2026-12-24T07:49:02Z"
+  },
+  {
+    "api_field": "WAS-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "WAS",
+    "new_version": "1.33.0.0-11",
+    "old_version": "1.33.0.0-7",
+    "timestamp": "2026-12-24T07:49:02Z"
   }
 ]

@@ -2906,6 +2906,68 @@
       "source": "qualys_release_notes_index",
       "version": "3.8.0.0-63"
     },
+    "ITAM|3.8.0.0-67": {
+      "module": "ITAM",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Discover Internet-Facing Assets Without Open Ports"
+          },
+          {
+            "description": "",
+            "title": "Include VMDR Map Scan Assets in EASM Discovery"
+          },
+          {
+            "description": "",
+            "title": "Discover\u00c2\u00a0MCP Servers on Your Internet-Facing Assets"
+          },
+          {
+            "description": "",
+            "title": "Exclude Cloud Assets from EASM Lightweight Scans"
+          },
+          {
+            "description": "",
+            "title": "Understand AI Footprint Across Your External Attack Surface"
+          },
+          {
+            "description": "",
+            "title": "View Hosting Categories for EASM Assets Not Discovered from Shodan"
+          },
+          {
+            "description": "",
+            "title": "Detect Email Authentication and DNS Misconfigurations on Your Domains"
+          },
+          {
+            "description": "",
+            "title": "Identify Cloud Asset Ownership Using Aliases"
+          },
+          {
+            "description": "",
+            "title": "Extend Vulnerability and Compliance Detection to OCI Assets"
+          },
+          {
+            "description": "",
+            "title": "Activate IPv6 Assets Based on Their DNS Hostnames"
+          },
+          {
+            "description": "",
+            "title": "Search Cloud Assets by IPv6 Addresses and OCI Network Details"
+          },
+          {
+            "description": "",
+            "title": "Tokens Update"
+          }
+        ],
+        "release_date": null,
+        "title": "CyberSecurity Asset Management / Global AssetView Release 3.8.0.0",
+        "url": "https://docs.qualys.com/en/csam/release-notes/cybersecurity_asset_management/release_3_8.htm",
+        "version": "3.8.0.0-67"
+      },
+      "retrieved_at": "2026-12-24T07:49:02Z",
+      "source": "qualys_release_notes_index",
+      "version": "3.8.0.0-67"
+    },
     "OCA|1.13.3.0-2": {
       "module": "OCA",
       "release": {
@@ -3787,6 +3849,48 @@
       "retrieved_at": "2026-11-25T17:38:08Z",
       "source": "qualys_release_notes_index",
       "version": "1.32.0.0-17"
+    },
+    "WAS|1.33.0.0-11": {
+      "module": "WAS",
+      "release": {
+        "features": [
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Diagnose Vulnerability Scans with Scan Analyzer"
+          },
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Authenticate Scans with Postman Collections"
+          },
+          {
+            "description": "Applies to:TotalAppSec and Web Application Scanning",
+            "title": "Schedule Reports for Dashboards with Web Application Scanning Widgets"
+          },
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Skip Notification Emails for Scheduled Reports with No Findings"
+          },
+          {
+            "description": "Applies to:TotalAppSec",
+            "title": "Trace Discovered APIs to Their Assets"
+          },
+          {
+            "description": "Applies to:TotalAppSec and Web Application Scanning",
+            "title": "Troubleshoot Discovery Scans with Debug Scan"
+          },
+          {
+            "description": "The following important and notable customer issues are fixed in this release:",
+            "title": "Fixes"
+          }
+        ],
+        "release_date": null,
+        "title": "TotalAppSec Release 2.13 | Web Application Scanning Release 1.33",
+        "url": "https://docs.qualys.com/en/tas/release-notes/total_app_sec/tas_2_13_was_1_33.htm",
+        "version": "1.33.0.0-11"
+      },
+      "retrieved_at": "2026-12-24T07:49:02Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.33.0.0-11"
     },
     "WAS|1.33.0.0-7": {
       "module": "WAS",
