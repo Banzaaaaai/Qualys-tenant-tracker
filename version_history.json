@@ -1462,5 +1462,13 @@
     "new_version": "4.3.0.0-356",
     "old_version": "4.3.0.0-344",
     "timestamp": "2026-12-24T15:48:09Z"
+  },
+  {
+    "api_field": "QWEB_VM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "QWEB_VM",
+    "new_version": "2.14.0-13-68",
+    "old_version": "2.14.0-7-60",
+    "timestamp": "2026-12-28T15:48:15Z"
   }
 ]
