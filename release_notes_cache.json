@@ -906,6 +906,28 @@
       "source": "qualys_release_notes_index",
       "version": "4.8.2.0-22"
     },
+    "CERTVIEW|4.8.2.0-23": {
+      "module": "CERTVIEW",
+      "release": {
+        "features": [
+          {
+            "description": "",
+            "title": "Spot Certificate Risk Faster with a Cleaner, More Readable Interface"
+          },
+          {
+            "description": "To make queries consistent across theAsset DetailsandCertificate Detailspages, certificate instance QQL tokens now share the asset.certificate.instance prefix.\u00c2\u00a0For example, certificate.instance.port (Asset Details) and asset.instance.port (Certificate Details) are both now asset.certificate.instance.port.",
+            "title": "Updated QQL Tokens"
+          }
+        ],
+        "release_date": null,
+        "title": "Certificate View Release 4.8.2",
+        "url": "https://docs.qualys.com/en/certview/release-notes/certview/release_4_8_2.htm",
+        "version": "4.8.2.0-23"
+      },
+      "retrieved_at": "2026-12-30T15:47:55Z",
+      "source": "qualys_release_notes_index",
+      "version": "4.8.2.0-23"
+    },
     "CLOUDVIEW|2.27.1-23": {
       "module": "CLOUDVIEW",
       "release": {
@@ -2085,6 +2107,68 @@
       "retrieved_at": "2026-12-23T15:48:09Z",
       "source": "qualys_release_notes_index",
       "version": "1.15.0-160"
+    },
+    "ETM|1.16.0-144": {
+      "module": "ETM",
+      "release": {
+        "features": [
+          {
+            "description": "Availability:Generally Available",
+            "title": "Set Due Dates and Track Plan Status in Risk Workbench"
+          },
+          {
+            "description": "Availability:Generally Available",
+            "title": "Track Ignored Findings and Progress in Plan Performance"
+          },
+          {
+            "description": "Availability:Generally Available",
+            "title": "Export a Plan as a Remediation Package"
+          },
+          {
+            "description": "Availability:Generally Available",
+            "title": "Choose Which Columns You See in the Risk Workbench Plan List"
+          },
+          {
+            "description": "Availability:Enablement Required (Beta)",
+            "title": "See What Each Attack Path Rule Detects and How to Reduce the Risk (Beta)"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Get Charts in ROCky Answers and Check the Data Behind Them"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "See When TruConfirm Validation Became Available for a CVE"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Select a CVE Source from a List When You Search in TruLens"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Search InstaScan Findings by Advisory, Title, or Date"
+          },
+          {
+            "description": "Availability:Enablement Required (Beta)",
+            "title": "Search Attack Path Rules by Rule ID (Beta)"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Get TruConfirm Scans and Scan Settings Through APIs"
+          },
+          {
+            "description": "Availability:Enablement Required",
+            "title": "Export InstaScan Findings with an API"
+          }
+        ],
+        "release_date": null,
+        "title": "ETM Release 1.16",
+        "url": "https://docs.qualys.com/en/etm/release-notes/etm/release_1_16.htm",
+        "version": "1.16.0-144"
+      },
+      "retrieved_at": "2026-12-30T15:47:55Z",
+      "source": "qualys_release_notes_index",
+      "version": "1.16.0-144"
     },
     "FIM|4.9.4.0-38": {
       "module": "FIM",

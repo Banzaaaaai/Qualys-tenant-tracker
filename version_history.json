@@ -1478,5 +1478,21 @@
     "new_version": "2.14.0-18-73",
     "old_version": "2.14.0-13-68",
     "timestamp": "2026-12-30T07:48:46Z"
+  },
+  {
+    "api_field": "ETM-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "ETM",
+    "new_version": "1.16.0-144",
+    "old_version": "1.15.0-160",
+    "timestamp": "2026-12-30T15:47:55Z"
+  },
+  {
+    "api_field": "CERTVIEW-VERSION",
+    "change_type": "VERSION_CHANGED",
+    "module": "CERTVIEW",
+    "new_version": "4.8.2.0-23",
+    "old_version": "4.8.2.0-22",
+    "timestamp": "2026-12-30T15:47:55Z"
   }
 ]
